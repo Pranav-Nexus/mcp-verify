@@ -21,7 +21,7 @@
     "type": "git",
     "url": "https://github.com/Pranav-Nexus/mcp-verify.git"
   },
-  "homepage": "https://github.com/Pranav-Nexus/mcp-verify#readme",
+  "homepage": "https://pranav-nexus.github.io/",
   "bugs": "https://github.com/Pranav-Nexus/mcp-verify/issues",
   "scripts": {
     "build": "tsc",
@@ -40,7 +40,10 @@
     "anthropic",
     "claude"
   ],
-  "author": "Pranav H",
+  "author": {
+    "name": "Pranav H",
+    "url": "https://pranav-nexus.github.io/"
+  },
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.26.0",
